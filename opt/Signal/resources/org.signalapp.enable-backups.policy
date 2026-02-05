@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD polkit Policy Configuration 1.0//EN" "http://www.freedesktop.org/software/polkit/policyconfig-1.dtd">
+<policyconfig>
+  <vendor>Signal Desktop</vendor>
+  <vendor_url>https://signal.org/</vendor_url>
+  <action id="org.signalapp.enable-backups">
+    <description>Enable backups</description>
+    <description xml:lang="af_ZA">Aktiveer rugsteun</description>
+    <description xml:lang="ar">تفعيل النسخ الاحتياطية</description>
+    <description xml:lang="az_AZ">Nüsxələməni fəallaşdır</description>
+    <description xml:lang="bg_BG">Активиране на архиви</description>
+    <description xml:lang="bn_BD">ব্যাকআপ সক্ষম করুন</description>
+    <description xml:lang="bs_BA">Aktiviraj rezervne kopije</description>
+    <description xml:lang="ca">Activa les còpies de seguretat</description>
+    <description xml:lang="cs">Povolit zálohování</description>
+    <description xml:lang="da">Aktivér sikkerhedskopier</description>
+    <description xml:lang="de">Backups aktivieren</description>
+    <description xml:lang="el">Ενεργοποίηση αντίγραφων ασφαλείας</description>
+    <description xml:lang="en">Enable backups</description>
+    <description xml:lang="es">Habilitar copias de seguridad</description>
+    <description xml:lang="et_EE">Luba varundamine</description>
+    <description xml:lang="eu">Gaitu babeskopiak</description>
+    <description xml:lang="fa_IR">فعال‌سازی پشتیبان‌ها</description>
+    <description xml:lang="fi">Ota varmuuskopiot käyttöön</description>
+    <description xml:lang="fr">Activer les sauvegardes</description>
+    <description xml:lang="ga_IE">Cumasaigh cúltacaithe</description>
+    <description xml:lang="gl_ES">Activar copias de seguranza</description>
+    <description xml:lang="gu_IN">બેકઅપ સક્ષમ કરો</description>
+    <description xml:lang="he">הפעלת גיבויים</description>
+    <description xml:lang="hi_IN">बैकअप चालू करें</description>
+    <description xml:lang="hr_HR">Omogući sigurnosne kopije</description>
+    <description xml:lang="hu">Biztonsági mentések bekapcsolása</description>
+    <description xml:lang="id">Aktifkan pencadangan</description>
+    <description xml:lang="it">Abilitare i backup</description>
+    <description xml:lang="ja">バックアップを有効にする</description>
+    <description xml:lang="ka_GE">სარეზერვო კოპირების ჩართვა</description>
+    <description xml:lang="kk_KZ">Резервтік көшірмелерді қосу</description>
+    <description xml:lang="km_KH">បើកការបម្រុងទុក</description>
+    <description xml:lang="kn_IN">ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</description>
+    <description xml:lang="ko">백업 활성화</description>
+    <description xml:lang="ky_KG">Камдык көчүрмөлөрдү иштетүү</description>
+    <description xml:lang="lt_LT">Įjungti atsargines kopijas</description>
+    <description xml:lang="lv_LV">Iespējot rezerves kopēšanu</description>
+    <description xml:lang="mk_MK">Вклучи резервна копија</description>
+    <description xml:lang="ml_IN">ബാക്കപ്പുകൾ പ്രവർത്തനക്ഷമമാക്കുക</description>
+    <description xml:lang="mr_IN">बॅकअप सक्षम करा</description>
+    <description xml:lang="ms">Mendayakan sandaran</description>
+    <description xml:lang="my">ဘက်ခ်အပ် လုပ်ဆောင်မည်</description>
+    <description xml:lang="nb">Slå på sikkerhetskopiering</description>
+    <description xml:lang="nl">Back-ups inschakelen</description>
+    <description xml:lang="pa_IN">ਬੈਕਅੱਪ ਨੂੰ ਸਮਰੱਥ ਕਰੋ</description>
+    <description xml:lang="pl">Włącz kopie zapasowe</description>
+    <description xml:lang="pt_BR">Habilitar backups</description>
+    <description xml:lang="pt_PT">Ativar cópias de segurança</description>
+    <description xml:lang="ro_RO">Activează backup-urile</description>
+    <description xml:lang="ru">Включить резервные копии</description>
+    <description xml:lang="sk_SK">Povoliť zálohovanie</description>
+    <description xml:lang="sl_SI">Dovoli varnostno kopiranje</description>
+    <description xml:lang="sq_AL">Aktivizoji kopjeruajtjet</description>
+    <description xml:lang="sr">Укључи резервне копије</description>
+    <description xml:lang="sv">Aktivera säkerhetskopior</description>
+    <description xml:lang="sw">Wezesha nakalahifadhi</description>
+    <description xml:lang="ta_IN">காப்புப்பிரதிகளை இயக்கு</description>
+    <description xml:lang="te_IN">ప్రత్యామ్నాయ ప్రారంభించు</description>
+    <description xml:lang="th">เปิดใช้การสำรองข้อมูล</description>
+    <description xml:lang="tl_PH">I-enable ang mga backup?</description>
+    <description xml:lang="tr">Yedekleri etkinleştir</description>
+    <description xml:lang="ug">زاپاسلارنى قوزغات</description>
+    <description xml:lang="uk_UA">Увімкнути</description>
+    <description xml:lang="ur">بیک اپ فعال کریں</description>
+    <description xml:lang="vi">Bật sao lưu</description>
+    <description xml:lang="yue">啟用備份</description>
+    <description xml:lang="zh_CN">启用备份</description>
+    <description xml:lang="zh_HK">啟用備份</description>
+    <description xml:lang="zh_Hant">啟用備份</description>
+
+    <message>Authentication is required to enable backups.</message>
+    <message xml:lang="af_ZA">Bevestiging word vereis om rugsteun te aktiveer.</message>
+    <message xml:lang="ar">المصادقة مطلوبة لتفعيل النسخ الاحتياطية.</message>
+    <message xml:lang="az_AZ">Ehtiyat nüsxələrin aktivləşdirilməsi üçün kimliyin yoxlanılması tələb olunur.</message>
+    <message xml:lang="bg_BG">За да активирате резервните копия, е необходимо удостоверяване.</message>
+    <message xml:lang="bn_BD">ব্যাকআপ সক্রিয় করার জন্য যাচাইকরণ প্রয়োজন।</message>
+    <message xml:lang="bs_BA">Za omogućavanje sigurnosnih kopija potrebna je autentifikacija.</message>
+    <message xml:lang="ca">És necessari que t'autentifiquis per habilitar les còpies de seguretat.</message>
+    <message xml:lang="cs">Pro povolení zálohování je vyžadováno ověření.</message>
+    <message xml:lang="da">Autentificering kræves for at aktivere sikkerhedskopier.</message>
+    <message xml:lang="de">Du musst dich authentifizieren, um Backups zu aktivieren.</message>
+    <message xml:lang="el">Απαιτείται έλεγχος ταυτότητας για την ενεργοποίηση των αντιγράφων ασφαλείας.</message>
+    <message xml:lang="en">Authentication is required to enable backups.</message>
+    <message xml:lang="es">Se requiere autenticación para habilitar las copias de seguridad.</message>
+    <message xml:lang="et_EE">Varundamise võimaldamiseks on vajalik autentimine.</message>
+    <message xml:lang="eu">Babeskopiak gaitzeko, autentifikatu egin behar zara.</message>
+    <message xml:lang="fa_IR">برای فعال‌سازی پشتیبان‌گیری، احراز هویت لازم است.</message>
+    <message xml:lang="fi">Todentaminen vaaditaan varmuuskopioiden käyttöönottamiseksi.</message>
+    <message xml:lang="fr">Vous devez vous authentifier pour activer les sauvegardes.</message>
+    <message xml:lang="ga_IE">Éilítear fíordheimhniú le cúltacaí a chumasú.</message>
+    <message xml:lang="gl_ES">Precísase autenticación para activar as copias de seguranza.</message>
+    <message xml:lang="gu_IN">બેકઅપ સક્ષમ કરવા માટે પ્રમાણીકરણ જરૂરી છે.</message>
+    <message xml:lang="he">נדרש אימות כדי להפעיל גיבויים.</message>
+    <message xml:lang="hi_IN">बैकअप चालू करने के लिए ऑथेंटिकेशन की ज़रूरत है।</message>
+    <message xml:lang="hr_HR">Za omogućavanje sigurnosnog kopiranja potrebna je provjera autentičnosti.</message>
+    <message xml:lang="hu">A biztonsági mentések engedélyezéséhez hitelesítés szükséges.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk mengaktifkan cadangan.</message>
+    <message xml:lang="it">È necessaria l'autenticazione per attivare i backup.</message>
+    <message xml:lang="ja">バックアップを有効にするには認証が必要です。</message>
+    <message xml:lang="ka_GE">სათადარიგო ასლების ჩასართავად ავტორიზაციაა საჭირო.</message>
+    <message xml:lang="kk_KZ">Сақтық көшірмені қосу үшін аутентификация керек.</message>
+    <message xml:lang="km_KH">ត្រូវមានការផ្ទៀងផ្ទាត់ ដើម្បីបើកការបម្រុងទុក។</message>
+    <message xml:lang="kn_IN">ಬ್ಯಾಕಪ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ದೃಢೀಕರಣದ ಅಗತ್ಯವಿದೆ.</message>
+    <message xml:lang="ko">백업을 활성화하려면 인증이 필요합니다.</message>
+    <message xml:lang="ky_KG">Камдык көчүрмөлөрдү иштетүү үчүн аутентификациядан өтүшүңүз керек.</message>
+    <message xml:lang="lt_LT">Norint įjungti atsargines kopijas, reikalingas autentifikavimas.</message>
+    <message xml:lang="lv_LV">Lai iespējotu rezerves kopijas, ir nepieciešama autentifikācija.</message>
+    <message xml:lang="mk_MK">Потребна е автентикација за да се овозможат резервни копии.</message>
+    <message xml:lang="ml_IN">ബാക്കപ്പുകൾ പ്രവർത്തനക്ഷമമാക്കാൻ പ്രാമാണീകരണം ആവശ്യമാണ്.</message>
+    <message xml:lang="mr_IN">बॅकअप्स सक्षम करण्यासाठी प्रमाणीकरण आवश्यक आहे.</message>
+    <message xml:lang="ms">Pengesahan diperlukan untuk mendayakan sandaran.</message>
+    <message xml:lang="my">ဘက်ခ်အပ်ပြုလုပ်ရန် စစ်မှန်ကြောင်းအတည်ပြုချက် လိုအပ်သည်။</message>
+    <message xml:lang="nb">Autentisering kreves for å aktivere sikkerhetskopiering.</message>
+    <message xml:lang="nl">Authenticatie is vereist om back-ups in te schakelen.</message>
+    <message xml:lang="pa_IN">ਬੈਕਅੱਪ ਨੂੰ ਸਮਰੱਥ ਬਣਾਉਣ ਲਈ ਪ੍ਰਮਾਣੀਕਰਨ ਲੋੜੀਂਦਾ ਹੈ।</message>
+    <message xml:lang="pl">Aby włączyć tworzenie kopii zapasowych, zweryfikuj swoją tożsamość.</message>
+    <message xml:lang="pt_BR">A autenticação é obrigatória para ativar backups.</message>
+    <message xml:lang="pt_PT">É necessária autenticação para ativar as cópias de segurança.</message>
+    <message xml:lang="ro_RO">Autentificarea este necesară pentru a activa backup-urile.</message>
+    <message xml:lang="ru">Для включения резервного копирования требуется аутентификация.</message>
+    <message xml:lang="sk_SK">Na povolenie zálohovania je potrebné overenie.</message>
+    <message xml:lang="sl_SI">Za omogočanje varnostnih kopij je potrebna avtentikacija.</message>
+    <message xml:lang="sq_AL">Kërkohet vërtetim për të aktivizuar kopjeruajtjet.</message>
+    <message xml:lang="sr">За омогућавање резервних копија потребна је потврда идентитета.</message>
+    <message xml:lang="sv">Autentisering krävs för att aktivera säkerhetskopior.</message>
+    <message xml:lang="sw">Uthibitishaji unahitajika ili uwezeshe uhifadhi nakala.</message>
+    <message xml:lang="ta_IN">காப்புப்பிரதிகளைச் செயல்படுத்த அங்கீகாரம் தேவை.</message>
+    <message xml:lang="te_IN">బ్యాకప్‌లను ప్రారంభించడానికి ప్రమాణీకరణ అవసరం.</message>
+    <message xml:lang="th">จำเป็นต้องตรวจยืนยันเพื่อเปิดใช้งานการสำรองข้อมูล</message>
+    <message xml:lang="tl_PH">Kinakailangan ng authentication para i-enable ang backups.</message>
+    <message xml:lang="tr">Yedeklemeleri etkinleştirmek için kimlik doğrulaması gerekir.</message>
+    <message xml:lang="ug">زاپاسلاشنى قوزغىتىش ئۈچۈن دەلىللەش تەلەپ قىلىنىدۇ.</message>
+    <message xml:lang="uk_UA">Щоб увімкнути резервне копіювання, потрібно здійснити автентифікацію.</message>
+    <message xml:lang="ur">بیک اپس فعال کرنے کے لیے توثیق درکار ہے۔</message>
+    <message xml:lang="vi">Cần xác thực để bật sao lưu.</message>
+    <message xml:lang="yue">要驗證咗先可以啟用備份。</message>
+    <message xml:lang="zh_CN">需要完成身份验证才能启用备份。</message>
+    <message xml:lang="zh_HK">啟用備份需要進行驗證。</message>
+    <message xml:lang="zh_Hant">啟用備份需要進行驗證。</message>
+
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

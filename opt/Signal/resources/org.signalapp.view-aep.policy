@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD polkit Policy Configuration 1.0//EN" "http://www.freedesktop.org/software/polkit/policyconfig-1.dtd">
+<policyconfig>
+  <vendor>Signal Desktop</vendor>
+  <vendor_url>https://signal.org/</vendor_url>
+  <action id="org.signalapp.view-aep">
+    <description>View backup key</description>
+    <description xml:lang="af_ZA">Sien rugsteunsleutel</description>
+    <description xml:lang="ar">عرض مفتاح النسخة الاحتياطية</description>
+    <description xml:lang="az_AZ">Ehtiyat nüsxə paroluna bax</description>
+    <description xml:lang="bg_BG">Преглед на резервния ключ</description>
+    <description xml:lang="bn_BD">ব্যাকআপ কি দেখুন</description>
+    <description xml:lang="bs_BA">Pogledajte rezervni ključ</description>
+    <description xml:lang="ca">Veure la teva clau de còpia de seguretat</description>
+    <description xml:lang="cs">Zobrazit záložní klíč</description>
+    <description xml:lang="da">Se sikkerhedskopieringsnøgle</description>
+    <description xml:lang="de">Backup-Schlüssel anzeigen</description>
+    <description xml:lang="el">Προβολή εφεδρικού κλειδιού</description>
+    <description xml:lang="en">View backup key</description>
+    <description xml:lang="es">Ver clave de copia de seguridad</description>
+    <description xml:lang="et_EE">Vaata varukoopia võtit</description>
+    <description xml:lang="eu">Ikusi babeskopia-gakoa</description>
+    <description xml:lang="fa_IR">مشاهده کلید پشتیبان</description>
+    <description xml:lang="fi">Näytä varmuuskopion avain</description>
+    <description xml:lang="fr">Afficher la clé de sauvegarde</description>
+    <description xml:lang="ga_IE">Féach ar an eochair chúltaca</description>
+    <description xml:lang="gl_ES">Ver clave de seguranza</description>
+    <description xml:lang="gu_IN">બેકઅપ કી જુઓ</description>
+    <description xml:lang="he">הצגת מפתח גיבוי</description>
+    <description xml:lang="hi_IN">बैकअप की देखें</description>
+    <description xml:lang="hr_HR">Prikaži ključ za sigurnosnu kopiju</description>
+    <description xml:lang="hu">Biztonsági kulcs megtekintése</description>
+    <description xml:lang="id">Lihat kunci cadangan</description>
+    <description xml:lang="it">Vedi la chiave per i backup</description>
+    <description xml:lang="ja">バックアップキーを表示する</description>
+    <description xml:lang="ka_GE">სათადარიგო ასლების გასაღების ნახვა</description>
+    <description xml:lang="kk_KZ">Сақтық кілтті көру</description>
+    <description xml:lang="km_KH">មើលសោបម្រុងទុក</description>
+    <description xml:lang="kn_IN">ಬ್ಯಾಕಪ್ ಕೀ ವೀಕ್ಷಿಸಿ</description>
+    <description xml:lang="ko">백업 키 보기</description>
+    <description xml:lang="ky_KG">Камдык көчүрмөнүн ачкычын көрүү</description>
+    <description xml:lang="lt_LT">Peržiūrėti atsarginės kopijos raktą</description>
+    <description xml:lang="lv_LV">Skatīt rezerves kopijas atslēgu</description>
+    <description xml:lang="mk_MK">Видете го клучот за резервни копии</description>
+    <description xml:lang="ml_IN">ബാക്കപ്പ് കീ കാണുക</description>
+    <description xml:lang="mr_IN">बॅकअप की बघा</description>
+    <description xml:lang="ms">Lihat kunci sandaran</description>
+    <description xml:lang="my">ဘက်ခ်အပ်ကီးကိုကြည့်ရန်</description>
+    <description xml:lang="nb">Se sikkerhetskode</description>
+    <description xml:lang="nl">Back-upsleutel weergeven</description>
+    <description xml:lang="pa_IN">ਬੈਕਅੱਪ ਕੁੰਜੀ ਦੇਖੋ</description>
+    <description xml:lang="pl">Wyświetl kod kopii zapasowej</description>
+    <description xml:lang="pt_BR">Ver chave de backup</description>
+    <description xml:lang="pt_PT">Ver chave da cópia de segurança</description>
+    <description xml:lang="ro_RO">Vezi codul de rezervă</description>
+    <description xml:lang="ru">Просмотреть резервный ключ</description>
+    <description xml:lang="sk_SK">Zobraziť záložný kľúč</description>
+    <description xml:lang="sl_SI">Ogled varnostnega ključa</description>
+    <description xml:lang="sq_AL">Shiko kodin e kopjeruajtjes</description>
+    <description xml:lang="sr">Прикажи кључ за резервне копије</description>
+    <description xml:lang="sv">Visa säkerhetskopieringsnyckel</description>
+    <description xml:lang="sw">Tazama ufunguo mbadala</description>
+    <description xml:lang="ta_IN">காப்புப்பிரதி குறியீட்டை காண்க</description>
+    <description xml:lang="te_IN">బ్యాకప్ కీని వీక్షించండి</description>
+    <description xml:lang="th">ดูกุญแจสำรอง</description>
+    <description xml:lang="tl_PH">Tingnan ang backup key</description>
+    <description xml:lang="tr">Yedekleme anahtarını görüntüle</description>
+    <description xml:lang="ug">زاپاسلاش ئاچقۇچىنى كۆرۈڭ</description>
+    <description xml:lang="uk_UA">Переглянути ключ від резервної копії</description>
+    <description xml:lang="ur">بیک اپ کیی دیکھیں</description>
+    <description xml:lang="vi">Xem mã khóa sao lưu</description>
+    <description xml:lang="yue">睇吓備份金鑰</description>
+    <description xml:lang="zh_CN">查看备份密钥</description>
+    <description xml:lang="zh_HK">檢視備份金鑰</description>
+    <description xml:lang="zh_Hant">檢視備份金鑰</description>
+
+    <message>Authentication is required to view your backup key.</message>
+    <message xml:lang="af_ZA">Bevestiging word vereis om jou rugsteunsleutel te sien.</message>
+    <message xml:lang="ar">المصادقة مطلوبة لعرض مفتاح النسخ الاحتياطي.</message>
+    <message xml:lang="az_AZ">Ehtiyat nüsxə şifrəsinə baxmanız üçün kimliyin yoxlanılması tələb olunur.</message>
+    <message xml:lang="bg_BG">За да видите своя резервен ключ, е необходимо удостоверяване.</message>
+    <message xml:lang="bn_BD">আপনার ব্যাকআপ 'কি' দেখার জন্য অথেন্টিকেশন প্রয়োজন।</message>
+    <message xml:lang="bs_BA">Za pregled vašeg sigurnosnog ključa potrebna je autentifikacija.</message>
+    <message xml:lang="ca">És necessari que t'autentifiquis per veure la teva clau de còpia de seguretat.</message>
+    <message xml:lang="cs">Pro zobrazení záložního klíče je vyžadováno ověření.</message>
+    <message xml:lang="da">Autentificering kræves for at se din sikkerhedskopinøgle.</message>
+    <message xml:lang="de">Du musst dich authentifizieren, um deinen Backup-Schlüssel anzuzeigen.</message>
+    <message xml:lang="el">Απαιτείται έλεγχος ταυτότητας για την προβολή του εφεδρικού κλειδιού σου.</message>
+    <message xml:lang="en">Authentication is required to view your backup key.</message>
+    <message xml:lang="es">Se requiere autenticación para ver tu clave de copia de seguridad.</message>
+    <message xml:lang="et_EE">Oma varukoopia võtme vaatamiseks on vajalik autentimine.</message>
+    <message xml:lang="eu">Babeskopia-gakoa ikusteko, autentifikatu egin behar zara.</message>
+    <message xml:lang="fa_IR">برای مشاهده رمز پشتیبان، احراز هویت لازم است.</message>
+    <message xml:lang="fi">Todentaminen vaaditaan varmuuskopion avaimen näyttämiseksi.</message>
+    <message xml:lang="fr">Vous devez vous authentifier pour afficher votre clé de sauvegarde.</message>
+    <message xml:lang="ga_IE">Éilítear fíordheimhniú le féachaint ar d'eochair chúltaca.</message>
+    <message xml:lang="gl_ES">Precísase autenticación para ver a clave de seguranza.</message>
+    <message xml:lang="gu_IN">તમારી બેકઅપ કી જોવા માટે પ્રમાણીકરણ જરૂરી છે.</message>
+    <message xml:lang="he">נדרש אימות כדי להציג את מפתח הגיבוי שלך.</message>
+    <message xml:lang="hi_IN">अपनी 'बैकअप की' देखने के लिए ऑथेंटिकेशन की ज़रूरत है।</message>
+    <message xml:lang="hr_HR">Za prikaz vašeg ključa za sigurnosnu kopiju potrebna je provjera autentičnosti.</message>
+    <message xml:lang="hu">A biztonsági kulcs megtekintéséhez hitelesítés szükséges.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk melihat kunci cadangan Anda.</message>
+    <message xml:lang="it">È necessaria l'autenticazione per vedere la tua chiave di backup.</message>
+    <message xml:lang="ja">バックアップキーを表示するには認証が必要です。</message>
+    <message xml:lang="ka_GE">შენი სათადარიგო ასლების გასაღების სანახავად ავტორიზაციაა საჭირო.</message>
+    <message xml:lang="kk_KZ">Сақтық кілтті көру үшін аутентификация керек.</message>
+    <message xml:lang="km_KH">ត្រូវមានការផ្ទៀងផ្ទាត់ដើម្បីមើលសោបម្រុងទុករបស់អ្នក។</message>
+    <message xml:lang="kn_IN">ನಿಮ್ಮ ಬ್ಯಾಕಪ್ ಕೀಯನ್ನು ವೀಕ್ಷಿಸಲು ದೃಢೀಕರಣದ ಅಗತ್ಯವಿದೆ.</message>
+    <message xml:lang="ko">백업 키를 확인하려면 인증이 필요합니다.</message>
+    <message xml:lang="ky_KG">Камдык көчүрмө ачкычын көрүү үчүн аутентификациядан өтүшүңүз керек.</message>
+    <message xml:lang="lt_LT">Norint peržiūrėti atsarginės kopijos raktą, reikalingas autentifikavimas.</message>
+    <message xml:lang="lv_LV">Lai skatītu rezerves kopijas atslēgu, ir nepieciešama autentifikācija.</message>
+    <message xml:lang="mk_MK">Потребна е автентикација за да го видите вашиот клуч за резервни копии.</message>
+    <message xml:lang="ml_IN">നിങ്ങളുടെ ബാക്കപ്പ് കീ കാണുന്നതിന് പ്രാമാണീകരണം ആവശ്യമാണ്.</message>
+    <message xml:lang="mr_IN">तुमची बॅकअप की पाहण्यासाठी प्रमाणीकरण आवश्यक आहे.</message>
+    <message xml:lang="ms">Pengesahan diperlukan untuk melihat kunci sandaran anda.</message>
+    <message xml:lang="my">သင့် ဘက်ခ်အပ်ကီးကို ကြည့်ရှုရန် စစ်မှန်ကြောင်းအတည်ပြုချက် လိုအပ်သည်။</message>
+    <message xml:lang="nb">Autentisering kreves for å vise sikkerhetskoden.</message>
+    <message xml:lang="nl">Authenticatie is vereist om je back-upsleutel te bekijken.</message>
+    <message xml:lang="pa_IN">ਤੁਹਾਡੀ ਬੈਕਅੱਪ ਕੁੰਜੀ ਦੇਖਣ ਲਈ ਪ੍ਰਮਾਣੀਕਰਨ ਲੋੜੀਂਦਾ ਹੈ।</message>
+    <message xml:lang="pl">Aby wyświetlić kod kopii zapasowej, zweryfikuj swoją tożsamość.</message>
+    <message xml:lang="pt_BR">É necessário fazer uma autenticação para ver sua chave de backup.</message>
+    <message xml:lang="pt_PT">É necessária autenticação para ver a sua chave da cópia de segurança.</message>
+    <message xml:lang="ro_RO">Este necesară autentificarea pentru a vizualiza cheia de rezervă.</message>
+    <message xml:lang="ru">Для просмотра вашего резервного ключа требуется аутентификация.</message>
+    <message xml:lang="sk_SK">Na zobrazenie záložného kľúča je potrebné overenie.</message>
+    <message xml:lang="sl_SI">Za ogled varnostnega ključa je potrebna avtentikacija.</message>
+    <message xml:lang="sq_AL">Kërkohet vërtetim për të parë kodin e kopjeruajtjes.</message>
+    <message xml:lang="sr">За преглед резервног кључа потребна је потврда идентитета.</message>
+    <message xml:lang="sv">Autentisering krävs för att visa din säkerhetskopieringsnyckel.</message>
+    <message xml:lang="sw">Uthibitishaji unahitajika ili utazame ufunguo wako mbadala.</message>
+    <message xml:lang="ta_IN">உங்கள் காப்புப்பிரதி குறியீட்டைப் பார்க்க அங்கீகாரம் தேவை.</message>
+    <message xml:lang="te_IN">మీ బ్యాకప్ కీని వీక్షించడానికి ప్రమాణీకరణ అవసరం.</message>
+    <message xml:lang="th">จำเป็นต้องตรวจยืนยันเพื่อดูกุญแจสำรองของคุณ</message>
+    <message xml:lang="tl_PH">Kinakailangan ng authentication para makita ang backup key mo.</message>
+    <message xml:lang="tr">Yedekleme anahtarını görüntülemek için kimlik doğrulaması gerekir.</message>
+    <message xml:lang="ug">زاپاسلاش ئاچقۇچىڭىزنى كۆرۈش ئۈچۈن دەلىللەش تەلەپ قىلىنىدۇ.</message>
+    <message xml:lang="uk_UA">Щоб переглянути ключ від резервної копії, потрібно здійснити автентифікацію.</message>
+    <message xml:lang="ur">اپنی بیک اپ کیی دیکھنے کے لیے توثیق درکار ہے۔</message>
+    <message xml:lang="vi">Cần xác thực để xem mã khóa sao lưu của bạn.</message>
+    <message xml:lang="yue">要驗證咗先可以睇備份金鑰。</message>
+    <message xml:lang="zh_CN">需要完成身份验证才能查看您的备份密钥。</message>
+    <message xml:lang="zh_HK">檢視備份金鑰需要進行驗證。</message>
+    <message xml:lang="zh_Hant">檢視備份金鑰需要進行驗證。</message>
+
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

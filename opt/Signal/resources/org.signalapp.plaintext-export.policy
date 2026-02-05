@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD polkit Policy Configuration 1.0//EN" "http://www.freedesktop.org/software/polkit/policyconfig-1.dtd">
+<policyconfig>
+  <vendor>Signal Desktop</vendor>
+  <vendor_url>https://signal.org/</vendor_url>
+  <action id="org.signalapp.plaintext-export">
+    <description>Export</description>
+    <description xml:lang="af_ZA">Voer uit</description>
+    <description xml:lang="ar">تصدير</description>
+    <description xml:lang="az_AZ">İxrac et</description>
+    <description xml:lang="bg_BG">Експортиране</description>
+    <description xml:lang="bn_BD">এক্সপোর্ট করুন</description>
+    <description xml:lang="bs_BA">Izvoz</description>
+    <description xml:lang="ca">Exporta</description>
+    <description xml:lang="cs">Exportovat</description>
+    <description xml:lang="da">Eksportér</description>
+    <description xml:lang="de">Exportieren</description>
+    <description xml:lang="el">Εξαγωγή</description>
+    <description xml:lang="en">Export</description>
+    <description xml:lang="es">Exportar</description>
+    <description xml:lang="et_EE">Ekspordi</description>
+    <description xml:lang="eu">Esportatu</description>
+    <description xml:lang="fa_IR">خروجی گرفتن</description>
+    <description xml:lang="fi">Vie</description>
+    <description xml:lang="fr">Exporter</description>
+    <description xml:lang="ga_IE">Easpórtáil</description>
+    <description xml:lang="gl_ES">Exportar</description>
+    <description xml:lang="gu_IN">એક્સપોર્ટ કરો</description>
+    <description xml:lang="he">יצוא</description>
+    <description xml:lang="hi_IN">एक्सपोर्ट करें</description>
+    <description xml:lang="hr_HR">Izvezi</description>
+    <description xml:lang="hu">Exportálás</description>
+    <description xml:lang="id">Ekspor</description>
+    <description xml:lang="it">Esporta</description>
+    <description xml:lang="ja">エクスポート</description>
+    <description xml:lang="ka_GE">ექსპორტირება</description>
+    <description xml:lang="kk_KZ">Экспорттау</description>
+    <description xml:lang="km_KH">នាំចេញ</description>
+    <description xml:lang="kn_IN">ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡಿ</description>
+    <description xml:lang="ko">내보내기</description>
+    <description xml:lang="ky_KG">Экспорттоо</description>
+    <description xml:lang="lt_LT">Eksportuoti</description>
+    <description xml:lang="lv_LV">Eksportēt</description>
+    <description xml:lang="mk_MK">Извези</description>
+    <description xml:lang="ml_IN">എക്സ്പോർട്ട് ചെയ്യുക</description>
+    <description xml:lang="mr_IN">एक्सपोर्ट करा</description>
+    <description xml:lang="ms">Eksport</description>
+    <description xml:lang="my">ထုတ်ယူရန်</description>
+    <description xml:lang="nb">Eksporter</description>
+    <description xml:lang="nl">Exporteren</description>
+    <description xml:lang="pa_IN">ਐਕਸਪੋਰਟ ਕਰੋ</description>
+    <description xml:lang="pl">Eksportuj</description>
+    <description xml:lang="pt_BR">Exportar</description>
+    <description xml:lang="pt_PT">Exportar</description>
+    <description xml:lang="ro_RO">Exportă</description>
+    <description xml:lang="ru">Экспорт</description>
+    <description xml:lang="sk_SK">Exportovať</description>
+    <description xml:lang="sl_SI">Izvozi</description>
+    <description xml:lang="sq_AL">Eksporto</description>
+    <description xml:lang="sr">Извези</description>
+    <description xml:lang="sv">Exportera</description>
+    <description xml:lang="sw">Hamisha</description>
+    <description xml:lang="ta_IN">ஏற்றுமதி செய்க</description>
+    <description xml:lang="te_IN">ఎగుమతి చేయండి</description>
+    <description xml:lang="th">ส่งออก</description>
+    <description xml:lang="tl_PH">I-export</description>
+    <description xml:lang="tr">Dışa aktar</description>
+    <description xml:lang="ug">چىقىرىش</description>
+    <description xml:lang="uk_UA">Експортувати</description>
+    <description xml:lang="ur">ایکسپورٹ کریں</description>
+    <description xml:lang="vi">Xuất</description>
+    <description xml:lang="yue">匯出</description>
+    <description xml:lang="zh_CN">导出</description>
+    <description xml:lang="zh_HK">匯出</description>
+    <description xml:lang="zh_Hant">匯出</description>
+
+    <message>Authentication is required to export your chat history.</message>
+    <message xml:lang="af_ZA">Bevestiging word vereis om jou kletsgeskiedenis uit te voer.</message>
+    <message xml:lang="ar">يجب المصادقة لتصدير سجال الدردشة الخاص بك.</message>
+    <message xml:lang="az_AZ">Çat tarixçəsini ixrac etmək üçün kimliyin yoxlanması tələb olunur.</message>
+    <message xml:lang="bg_BG">За експортиране на вашата история на чата е необходимо удостоверяване.</message>
+    <message xml:lang="bn_BD">আপনার চ্যাট-এর ইতিহাস এক্সপোর্ট করার জন্য যাচাইকরণ প্রয়োজন।</message>
+    <message xml:lang="bs_BA">Za izvoz historije chata potrebna je autentifikacija.</message>
+    <message xml:lang="ca">És necessari que t'autentifiquis per exportar el teu historial del xat.</message>
+    <message xml:lang="cs">Pro export historie chatů je vyžadováno ověření.</message>
+    <message xml:lang="da">Autentificering kræves for at eksportere din chathistorik.</message>
+    <message xml:lang="de">Du musst dich authentifizieren, um deinen Chat-Verlauf zu exportieren.</message>
+    <message xml:lang="el">Απαιτείται έλεγχος ταυτότητας για την εξαγωγή του ιστορικού συνομιλιών σου.</message>
+    <message xml:lang="en">Authentication is required to export your chat history.</message>
+    <message xml:lang="es">Se requiere autenticación para exportar tu historial de chat.</message>
+    <message xml:lang="et_EE">Vestlusajaloo eksportimiseks on vajalik autentimine.</message>
+    <message xml:lang="eu">Txat-historia esportatzeko, autentifikatu egin behar zara.</message>
+    <message xml:lang="fa_IR">برای صادر کردن تاریخچه گفتگو، احراز هویت لازم است.</message>
+    <message xml:lang="fi">Todentaminen vaaditaan keskusteluhistorian viemiseksi.</message>
+    <message xml:lang="fr">Vous devez vous authentifier pour exporter l'historique de vos conversations.</message>
+    <message xml:lang="ga_IE">Éilítear fíordheimhniú le do stair comhráite a easpórtáil.</message>
+    <message xml:lang="gl_ES">Precísase autenticación para exportar o historal do chat.</message>
+    <message xml:lang="gu_IN">તમારી ચેટ હિસ્ટ્રી નિકાસ કરવા માટે પ્રમાણીકરણ જરૂરી છે.</message>
+    <message xml:lang="he">נדרש אימות כדי לייצא את היסטוריית הצ'אט שלך.</message>
+    <message xml:lang="hi_IN">अपनी पुरानी चैट एक्सपोर्ट करने के लिए ऑथेंटिकेशन की ज़रूरत है।</message>
+    <message xml:lang="hr_HR">Za izvoz povijesti razgovora potrebna je provjera autentičnosti.</message>
+    <message xml:lang="hu">A csevegési előzmények exportálásához hitelesítés szükséges.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk mengekspor riwayat chat Anda.</message>
+    <message xml:lang="it">È necessaria l'autenticazione per esportare la tua cronologia chat.</message>
+    <message xml:lang="ja">チャット履歴をエクスポートするには認証が必要です。</message>
+    <message xml:lang="ka_GE">შენი ჩატის ისტორიის გადასატანად ავტორიზაციაა საჭირო.</message>
+    <message xml:lang="kk_KZ">Чат тарихын экспорттау үшін аутентификация керек.</message>
+    <message xml:lang="km_KH">ត្រូវមានការផ្ទៀងផ្ទាត់ដើម្បីនាំចេញប្រវត្តិជជែករបស់អ្នក។</message>
+    <message xml:lang="kn_IN">ನಿಮ್ಮ ಚಾಟ್ ಇತಿಹಾಸವನ್ನು ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡಲು ದೃಢೀಕರಣದ ಅಗತ್ಯವಿದೆ.</message>
+    <message xml:lang="ko">대화 기록을 내보내려면 인증이 필요합니다.</message>
+    <message xml:lang="ky_KG">Маек таржымалын экспорттоо үчүн аутентификациядан өтүшүңүз керек.</message>
+    <message xml:lang="lt_LT">Norint eksportuoti pokalbių istoriją, reikalingas autentifikavimas.</message>
+    <message xml:lang="lv_LV">Lai eksportētu sarunu vēsturi, ir nepieciešama autentifikācija.</message>
+    <message xml:lang="mk_MK">Потребна е автентикација за да се извезе вашата историја на разговори.</message>
+    <message xml:lang="ml_IN">നിങ്ങളുടെ ചാറ്റ് ചരിത്രം എക്സ്പോർട്ട് ചെയ്യുന്നതിന് പ്രാമാണീകരണം ആവശ്യമാണ്.</message>
+    <message xml:lang="mr_IN">तुमचा चॅट इतिहास एक्सपोर्ट करण्यासाठी प्रमाणीकरण आवश्यक आहे.</message>
+    <message xml:lang="ms">Pengesahan diperlukan untuk mengeksport sejarah sembang anda.</message>
+    <message xml:lang="my">သင့်ချက်(တ်)မှတ်တမ်းကို ထုတ်ယူရန် စစ်မှန်ကြောင်းအတည်ပြုချက် လိုအပ်သည်။</message>
+    <message xml:lang="nb">Autentisering kreves for å eksportere samtaleloggen.</message>
+    <message xml:lang="nl">Authenticatie is vereist om je chatgeschiedenis te exporteren.</message>
+    <message xml:lang="pa_IN">ਤੁਹਾਡੀ ਪੁਰਾਣੀ ਚੈਟ ਨੂੰ ਐਕਸਪੋਰਟ ਕਰਨ ਲਈ ਪ੍ਰਮਾਣੀਕਰਨ ਲੋੜੀਂਦਾ ਹੈ।</message>
+    <message xml:lang="pl">Aby wyeksportować historię czatu, zweryfikuj swoją tożsamość.</message>
+    <message xml:lang="pt_BR">É necessário fazer uma autenticação para exportar seu histórico de conversa.</message>
+    <message xml:lang="pt_PT">É necessária autenticação para exportar o seu histórico de chats.</message>
+    <message xml:lang="ro_RO">Este necesară autentificarea pentru a exporta istoricul chatului.</message>
+    <message xml:lang="ru">Для экспорта истории чата требуется аутентификация.</message>
+    <message xml:lang="sk_SK">Na exportovanie histórie četov je potrebné overenie.</message>
+    <message xml:lang="sl_SI">Za izvoz zgodovine klepeta je potrebna avtentikacija.</message>
+    <message xml:lang="sq_AL">Kërkohet vërtetim për të eksportuar historikun e bisedës.</message>
+    <message xml:lang="sr">За извоз историје ћаскања потребна је потврда идентитета.</message>
+    <message xml:lang="sv">Autentisering krävs för att exportera din chatthistorik.</message>
+    <message xml:lang="sw">Uthibitishaji unahitajika ili uhamishe historia yako ya gumzo.</message>
+    <message xml:lang="ta_IN">உங்கள் சாட் வரலாற்றை ஏற்றுமதி செய்ய அங்கீகாரம் தேவை.</message>
+    <message xml:lang="te_IN">మీ చాట్ చరిత్రను ఎగుమతి చేయడానికి ప్రమాణీకరణ అవసరం.</message>
+    <message xml:lang="th">จำเป็นต้องตรวจยืนยันเพื่อส่งออกประวัติการแชทของคุณ</message>
+    <message xml:lang="tl_PH">Kinakailangan ng authentication para ma-export ang chat history mo.</message>
+    <message xml:lang="tr">Sohbet geçmişini dışa aktarmak için kimlik doğrulaması gerekir.</message>
+    <message xml:lang="ug">سۆھبەت تارىخىڭىزنى ئېكسپورت قىلىش ئۈچۈن دەلىللەش تەلەپ قىلىنىدۇ.</message>
+    <message xml:lang="uk_UA">Щоб експортувати історію чатів, потрібно здійснити автентифікацію.</message>
+    <message xml:lang="ur">آپ کی چیٹ ہسٹری ایکسپورٹ کرنے کے لیے توثیق درکار ہے۔</message>
+    <message xml:lang="vi">Cần xác thực để xuất lịch sử trò chuyện của bạn.</message>
+    <message xml:lang="yue">要驗證咗先可以匯出聊天紀錄。</message>
+    <message xml:lang="zh_CN">需要完成身份验证才能导出您的聊天记录。</message>
+    <message xml:lang="zh_HK">匯出聊天紀錄需要進行驗證。</message>
+    <message xml:lang="zh_Hant">匯出聊天紀錄需要進行驗證。</message>
+
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

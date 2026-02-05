@@ -1,0 +1,1 @@
+opt/Signal/signal-desktop filter=lfs diff=lfs merge=lfs -text
